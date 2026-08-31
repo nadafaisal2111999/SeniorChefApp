@@ -1,0 +1,35 @@
+name: food2
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  translator: ^1.0.4+1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  rename_app: ^1.6.6
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  assets:
+    - assets/images/icon.jpg
+  uses-material-design: true
+
+flutter_launcher_icons:
+  image_path: "assets/images/icon.jpg"
+  android: true
+  ios: true
